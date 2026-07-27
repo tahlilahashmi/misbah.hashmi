@@ -5,19 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Misbah Hashmi | Professional Henna Artist</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     
     <style>
         :root {
-            --gold-primary: #D4AF37;
-            --gold-light: #F3E5AB;
-            --gold-dark: #AA7C11;
-            --bg-dark: #0D0D0D;
-            --bg-card: #171717;
-            --text-light: #F5F5F5;
-            --text-muted: #A0A0A0;
-            --button-black: #000000;
-            --accent-border: #D4AF37;
+            --gold-primary: #d4af37;
+            --gold-light: #f3e5ab;
+            --gold-dark: #aa7c11;
+            --bg-dark: #121212;
+            --bg-card: #1e1e1e;
+            --text-light: #f5f5f5;
+            --text-muted: #a0a0a0;
+            --accent-border: rgba(212, 175, 55, 0.3);
         }
 
         * {
@@ -44,14 +43,14 @@
             position: fixed;
             top: 0;
             width: 100%;
-            background: rgba(13, 13, 13, 0.95);
+            background: rgba(18, 18, 18, 0.95);
             backdrop-filter: blur(10px);
             border-bottom: 1px solid rgba(212, 175, 55, 0.2);
-            z-index: 1000;
             padding: 15px 5%;
             display: flex;
             justify-content: space-between;
             align-items: center;
+            z-index: 1000;
         }
 
         .brand-logo {
@@ -63,10 +62,9 @@
         }
 
         .brand-logo span {
+            font-size: 14px;
             color: var(--text-light);
-            font-size: 13px;
             display: block;
-            font-family: 'Poppins', sans-serif;
             font-weight: 300;
             letter-spacing: 2px;
             text-transform: uppercase;
@@ -82,7 +80,6 @@
             color: var(--text-light);
             text-decoration: none;
             font-size: 15px;
-            font-weight: 500;
             transition: color 0.3s;
         }
 
@@ -90,76 +87,61 @@
             color: var(--gold-primary);
         }
 
-        /* Buttons (Black with Gold Accent) */
-        .btn-black {
-            background-color: var(--button-black);
-            color: var(--gold-primary);
-            border: 2px solid var(--gold-primary);
-            padding: 12px 28px;
-            border-radius: 30px;
-            font-size: 15px;
-            font-weight: 600;
-            cursor: pointer;
-            text-decoration: none;
-            display: inline-block;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.15);
-        }
-
-        .btn-black:hover {
-            background-color: var(--gold-primary);
-            color: #000;
-            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
-            transform: translateY(-2px);
-        }
-
-        /* Home Section */
-        .hero-section {
+        /* Hero Section */
+        .hero {
             min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 120px 5% 60px;
-            background: radial-gradient(circle at center, rgba(212, 175, 55, 0.08) 0%, rgba(13, 13, 13, 1) 70%);
             text-align: center;
+            padding: 120px 20px 60px;
+            background: radial-gradient(circle at center, rgba(212, 175, 55, 0.1) 0%, rgba(18, 18, 18, 1) 70%);
         }
 
         .hero-content {
             max-width: 800px;
         }
 
-        .hero-subtitle {
-            color: var(--gold-primary);
-            font-size: 16px;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            margin-bottom: 15px;
-        }
-
         .hero-title {
-            font-size: 52px;
-            color: #FFF;
-            margin-bottom: 20px;
-            line-height: 1.2;
+            font-size: 50px;
+            color: var(--gold-primary);
+            margin-bottom: 10px;
         }
 
         .hero-title span {
-            color: var(--gold-primary);
             font-style: italic;
         }
 
-        .hero-description {
-            font-size: 17px;
-            color: var(--text-muted);
-            margin-bottom: 35px;
-            font-weight: 300;
+        .hero-subtitle {
+            font-size: 20px;
+            color: var(--gold-light);
+            margin-bottom: 20px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
         }
 
-        .hero-buttons {
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-            flex-wrap: wrap;
+        .hero-description {
+            color: var(--text-muted);
+            margin-bottom: 30px;
+            font-size: 16px;
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, var(--gold-primary), var(--gold-dark));
+            color: #000;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 30px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
         }
 
         /* Portfolio / Gallery Section */
@@ -169,7 +151,7 @@
 
         .section-title {
             text-align: center;
-            font-size: 38px;
+            font-size: 36px;
             color: var(--gold-primary);
             margin-bottom: 10px;
         }
@@ -183,7 +165,7 @@
 
         .gallery-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 25px;
         }
 
@@ -196,9 +178,8 @@
         }
 
         .gallery-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.2);
-            border-color: var(--gold-primary);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.2);
         }
 
         .gallery-img-container {
@@ -235,7 +216,7 @@
             font-size: 14px;
         }
 
-        /* Popup Image View (Lightbox) */
+        /* Lightbox for Image Preview */
         .lightbox {
             display: none;
             position: fixed;
@@ -243,7 +224,7 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(0, 0, 0, 0.9);
+            background: rgba(0,0,0,0.9);
             z-index: 2000;
             justify-content: center;
             align-items: center;
@@ -252,9 +233,9 @@
 
         .lightbox-content {
             max-width: 90%;
-            max-height: 85vh;
-            border-radius: 8px;
+            max-height: 90%;
             border: 2px solid var(--gold-primary);
+            border-radius: 8px;
         }
 
         .lightbox-close {
@@ -262,49 +243,39 @@
             top: 20px;
             right: 30px;
             color: var(--gold-primary);
-            font-size: 35px;
+            font-size: 40px;
             cursor: pointer;
         }
 
         /* Booking Section */
-        .booking-container {
-            background: var(--bg-card);
+        .booking-section {
+            background-color: var(--bg-card);
             border: 1px solid var(--accent-border);
-            border-radius: 16px;
+            border-radius: 15px;
             max-width: 800px;
             margin: 0 auto;
             padding: 40px;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
-        }
-
-        .booking-form {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
         }
 
         .form-group {
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
-
-        .form-group.full-width {
-            grid-column: span 2;
+            margin-bottom: 20px;
         }
 
         .form-group label {
+            display: block;
             color: var(--gold-light);
-            font-size: 14px;
+            margin-bottom: 8px;
             font-weight: 500;
         }
 
         .form-group input, .form-group select, .form-group textarea {
-            background: #0D0D0D;
-            border: 1px solid rgba(212, 175, 55, 0.4);
+            width: 100%;
             padding: 12px 15px;
+            background: #121212;
+            border: 1px solid rgba(212, 175, 55, 0.3);
             border-radius: 8px;
-            color: #FFF;
+            color: #ffffff;
             font-size: 15px;
             outline: none;
             transition: border-color 0.3s;
@@ -318,23 +289,21 @@
         .social-section {
             text-align: center;
             padding: 50px 5%;
-            background: rgba(23, 23, 23, 0.5);
-            border-top: 1px solid rgba(212, 175, 55, 0.1);
         }
 
         .social-icons {
             display: flex;
             justify-content: center;
             gap: 25px;
-            margin-top: 25px;
+            margin-top: 20px;
         }
 
-        .social-icon-btn {
+        .social-icon {
             width: 55px;
             height: 55px;
-            background: var(--button-black);
-            border: 1px solid var(--gold-primary);
             border-radius: 50%;
+            background: var(--bg-card);
+            border: 1px solid var(--gold-primary);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -344,18 +313,17 @@
             transition: all 0.3s ease;
         }
 
-        .social-icon-btn:hover {
+        .social-icon:hover {
             background: var(--gold-primary);
             color: #000;
             transform: translateY(-5px);
-            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
         }
 
         /* Footer */
         footer {
             text-align: center;
-            padding: 25px 5%;
-            background: #050505;
+            padding: 25px;
+            background: #0a0a0a;
             color: var(--text-muted);
             font-size: 14px;
             border-top: 1px solid rgba(212, 175, 55, 0.1);
@@ -364,10 +332,9 @@
         /* Responsive Mobile Layout */
         @media (max-width: 768px) {
             .hero-title { font-size: 36px; }
-            .booking-form { grid-template-columns: 1fr; }
-            .form-group.full-width { grid-column: span 1; }
+            .hero-subtitle { font-size: 16px; }
             nav ul { display: none; }
-            header { justify-content: center; }
+            .booking-section { padding: 20px; }
         }
     </style>
 </head>
@@ -376,40 +343,36 @@
     <header>
         <a href="#home" class="brand-logo">
             MISBAH HASHMI
-            <span>Henna Artist</span>
+            <span>HENNA ARTIST</span>
         </a>
         <nav>
             <ul>
                 <li><a href="#home">Home</a></li>
-                <li><a href="#gallery">Henna Designs</a></li>
+                <li><a href="#gallery">Designs</a></li>
                 <li><a href="#booking">Book Appointment</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <section id="home" class="hero-section">
+    <section id="home" class="hero">
         <div class="hero-content">
-            <p class="hero-subtitle">Welcome To My Art Studio</p>
-            <h1 class="hero-title">Misbah Hashmi <br><span>Henna Artist</span></h1>
-            <p class="hero-description">
-                Specializing in Bridal Henna, Modern Arabic Designs, Delicate Floral Vines, and Traditional Patterns. Transforming your special celebrations into timeless art.
-            </p>
-            <div class="hero-buttons">
-                <a href="#gallery" class="btn-black"><i class="fas fa-images"></i> View Designs</a>
-                <a href="#booking" class="btn-black" style="background: var(--gold-primary); color: #000;"><i class="fas fa-calendar-check"></i> Book Appointment</a>
-            </div>
+            <h2 class="hero-subtitle">Welcome To My Art Studio</h2>
+            <h1 class="hero-title">Misbah Hashmi <span>Henna Artist</span></h1>
+            <p class="hero-description">Specializing in Bridal Henna, Modern Arabic Designs, Delicate Floral Vines, and Traditional Patterns. Transforming your special moments into beautiful art.</p>
+            <a href="#booking" class="btn-gold">Book Appointment Now</a>
         </div>
     </section>
 
-    <section id="gallery" class="section-padding" style="background-color: #0A0A0A;">
+    <section id="gallery" class="section-padding">
         <h2 class="section-title">Previous Projects & Designs</h2>
-        <p class="section-subtitle">Click any design to view full screen</p>
-        
+        <p class="section-subtitle">Click on any design to view full screen</p>
+
         <div class="gallery-grid">
+            
             <div class="gallery-card">
                 <div class="gallery-img-container" onclick="openLightbox(this.querySelector('img').src)">
-                    <img src="https://images.unsplash.com/photo-1583200845326-11b016335128?q=80&w=800&auto=format&fit=crop" alt="Traditional Bridal Henna" class="gallery-img">
+                    <img src="henna2.jpg" alt="Royal Bridal Mehndi" class="gallery-img">
                 </div>
                 <div class="gallery-info">
                     <h3>Royal Bridal Mehndi</h3>
@@ -419,138 +382,145 @@
 
             <div class="gallery-card">
                 <div class="gallery-img-container" onclick="openLightbox(this.querySelector('img').src)">
-                    <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=800&auto=format&fit=crop" alt="Floral Arabic Mehndi" class="gallery-img">
+                    <img src="henna3.jpg" alt="Traditional Bridal Henna" class="gallery-img">
+                </div>
+                <div class="gallery-info">
+                    <h3>Traditional Bridal Henna</h3>
+                    <p>Detailed henna patterns for brides & festive occasions</p>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <div class="gallery-img-container" onclick="openLightbox(this.querySelector('img').src)">
+                    <img src="henna4.jpg" alt="Modern Floral Art" class="gallery-img">
                 </div>
                 <div class="gallery-info">
                     <h3>Modern Floral Art</h3>
-                    <p>Shaded floral vines & modern Arabic details</p>
+                    <p>Shaded floral vines & modern arabic details</p>
                 </div>
             </div>
 
             <div class="gallery-card">
                 <div class="gallery-img-container" onclick="openLightbox(this.querySelector('img').src)">
-                    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?q=80&w=800&auto=format&fit=crop" alt="Minimalist Leaf Vines" class="gallery-img">
+                    <img src="henna5.jpg" alt="Minimalist Leafy Vines" class="gallery-img">
                 </div>
                 <div class="gallery-info">
                     <h3>Minimalist Leafy Vines</h3>
-                    <p>Subtle, elegant leaf-patterned backhand art</p>
+                    <p>Subtle, elegant leaf patterned backhand art</p>
                 </div>
             </div>
 
             <div class="gallery-card">
                 <div class="gallery-img-container" onclick="openLightbox(this.querySelector('img').src)">
-                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop" alt="Full Arm Henna" class="gallery-img">
+                    <img src="henna6.jpg" alt="Traditional Palm Mandala" class="gallery-img">
                 </div>
                 <div class="gallery-info">
-                    <h3>Full Arm Floral Bel</h3>
-                    <p>Graceful bold flower patterns along the arms</p>
+                    <h3>Traditional Palm Mandala</h3>
+                    <p>Colorful bold flower patterns along the arms</p>
                 </div>
             </div>
 
             <div class="gallery-card">
                 <div class="gallery-img-container" onclick="openLightbox(this.querySelector('img').src)">
-                    <img src="https://images.unsplash.com/photo-1600003014755-ba31aa59c4b6?q=80&w=800&auto=format&fit=crop" alt="Classic Mandala" class="gallery-img">
+                    <img src="henna7.jpg" alt="Colorful Bold Flower Art" class="gallery-img">
                 </div>
                 <div class="gallery-info">
-                    <h3>Classic Mandala Art</h3>
-                    <p>Traditional palm mandala with detailed fingers</p>
+                    <h3>Colorful Bold Flower Art</h3>
+                    <p>Unique & gorgeous designs for guests & parties</p>
                 </div>
             </div>
 
-            <div class="gallery-card">
-                <div class="gallery-img-container" onclick="openLightbox(this.querySelector('img').src)">
-                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=800&auto=format&fit=crop" alt="Festive Party Henna" class="gallery-img">
-                </div>
-                <div class="gallery-info">
-                    <h3>Festive / Party Henna</h3>
-                    <p>Quick & gorgeous designs for guests & events</p>
-                </div>
-            </div>
         </div>
     </section>
 
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" class="lightbox-content" src="" alt="Full Screen Design">
+    </div>
+
     <section id="booking" class="section-padding">
-        <h2 class="section-title">Book An Appointment</h2>
-        <p class="section-subtitle">Choose your time and date to confirm via WhatsApp instantly!</p>
-
-        <div class="booking-container">
-            <form class="booking-form" onsubmit="sendWhatsAppBooking(event)">
+        <div class="booking-section">
+            <h2 class="section-title" style="margin-bottom: 25px;">Book An Appointment</h2>
+            <form id="bookingForm" onsubmit="sendToWhatsApp(event)">
                 <div class="form-group">
-                    <label for="name"><i class="fas fa-user"></i> Full Name *</label>
-                    <input type="text" id="name" required placeholder="Your full name">
+                    <label><i class="fa-solid fa-user"></i> Your Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
                 </div>
 
                 <div class="form-group">
-                    <label for="phone"><i class="fas fa-phone"></i> Phone / WhatsApp Number *</label>
-                    <input type="tel" id="phone" required placeholder="+971 50 163 2174">
+                    <label><i class="fa-solid fa-phone"></i> WhatsApp / Phone Number</label>
+                    <input type="tel" id="phone" placeholder="+92 300 0000000" required>
                 </div>
 
                 <div class="form-group">
-                    <label for="service"><i class="fas fa-paint-brush"></i> Henna Service *</label>
+                    <label><i class="fa-solid fa-paint-brush"></i> Henna Service / Event</label>
                     <select id="service" required>
                         <option value="Bridal Henna Package">Bridal Henna Package</option>
-                        <option value="Party / Guest Henna">Party / Festive Henna</option>
-                        <option value="Custom Floral Henna">Custom Floral / Arabic Henna</option>
-                        <option value="Minimalist Henna">Minimalist / Leafy Design</option>
+                        <option value="Party / Guest Henna">Party / Guest Henna</option>
+                        <option value="Custom Floral / Arabic Design">Custom Floral / Arabic Design</option>
+                        <option value="Minimalist Henna Design">Minimalist Henna Design</option>
                     </select>
                 </div>
 
                 <div class="form-group">
-                    <label for="date"><i class="fas fa-calendar-alt"></i> Preferred Date *</label>
+                    <label><i class="fa-solid fa-calendar-alt"></i> Preferred Date</label>
                     <input type="date" id="date" required>
                 </div>
 
                 <div class="form-group">
-                    <label for="time"><i class="fas fa-clock"></i> Preferred Time Slot *</label>
-                    <select id="time" required>
-                        <option value="10:00 AM - 12:00 PM">10:00 AM - 12:00 PM</option>
-                        <option value="12:00 PM - 02:00 PM">12:00 PM - 02:00 PM</option>
-                        <option value="02:00 PM - 04:00 PM">02:00 PM - 04:00 PM</option>
-                        <option value="04:00 PM - 06:00 PM">04:00 PM - 06:00 PM</option>
-                        <option value="06:00 PM - 08:00 PM">06:00 PM - 08:00 PM</option>
-                    </select>
+                    <label><i class="fa-solid fa-location-dot"></i> Event Location / City</label>
+                    <input type="text" id="location" placeholder="e.g. Dubai, Karachi, etc." required>
                 </div>
 
                 <div class="form-group">
-                    <label for="location"><i class="fas fa-map-marker-alt"></i> Location / City *</label>
-                    <input type="text" id="location" required placeholder="e.g. Dubai, Abu Dhabi, etc.">
-                </div>
-
-                <div class="form-group full-width">
-                    <label for="notes"><i class="fas fa-comment-dots"></i> Design Notes / Requirements</label>
+                    <label><i class="fa-solid fa-comment-dots"></i> Design Details / Special Requests</label>
                     <textarea id="notes" rows="4" placeholder="Mention design preferences or number of guests..."></textarea>
                 </div>
 
-                <div class="form-group full-width" style="text-align: center; margin-top: 15px;">
-                    <button type="submit" class="btn-black" style="width: 100%; max-width: 400px; margin: 0 auto; padding: 15px;">
-                        <i class="fab fa-whatsapp" style="font-size: 20px; color: #25D366; margin-right: 8px;"></i> Book Appointment via WhatsApp
-                    </button>
-                </div>
+                <button type="submit" class="btn-gold" style="width: 100%; text-align: center; cursor: pointer;">
+                    <i class="fa-brands fa-whatsapp"></i> Book Appointment via WhatsApp
+                </button>
             </form>
         </div>
     </section>
 
     <section id="contact" class="social-section">
-        <h2 class="section-title" style="font-size: 30px;">Follow Misbah Hashmi</h2>
-        <p style="color: var(--text-muted); max-width: 600px; margin: 10px auto 0;">
-            Follow on social media for design videos, tutorials, and instant updates!
-        </p>
-
+        <h2 class="section-title" style="font-size: 28px;">Follow Misbah Hashmi</h2>
+        <p style="color: var(--text-muted); margin-top: 5px;">Follow on social media for video tutorials & instant updates!</p>
         <div class="social-icons">
-            <a href="https://wa.me/971501632174" target="_blank" class="social-icon-btn" title="WhatsApp Business">
-                <i class="fab fa-whatsapp"></i>
-            </a>
-
-            <a href="https://www.instagram.com/misbahhashmi567?igsh=cXN0cGhzbWVpNXlm" target="_blank" class="social-icon-btn" title="Instagram">
-                <i class="fab fa-instagram"></i>
-            </a>
-
-            <a href="https://www.tiktok.com/@misbah.hashmi" target="_blank" class="social-icon-btn" title="TikTok">
-                <i class="fab fa-tiktok"></i>
-            </a>
+            <a href="https://instagram.com" target="_blank" class="social-icon" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://tiktok.com" target="_blank" class="social-icon" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://wa.me/923171012214" target="_blank" class="social-icon" title="WhatsApp Business"><i class="fa-brands fa-whatsapp"></i></a>
         </div>
     </section>
 
     <footer>
         <p>&copy; 2026 Misbah Hashmi Henna Artist. All Rights Reserved.</p>
     </footer>
+
+    <script>
+        function openLightbox(src) {
+            document.getElementById('lightbox-img').src = src;
+            document.getElementById('lightbox').style.display = 'flex';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').style.display = 'none';
+        }
+
+        function sendToWhatsApp(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const date = document.getElementById('date').value;
+            const location = document.getElementById('location').value;
+            const notes = document.getElementById('notes').value;
+
+            const text = `*New Henna Booking Request*%0A%0A` +
+                         `*Name:* ${name}%0A` +
+                         `*Phone:* ${phone}%0A` +
+                         `*Service:* ${service}%0A` +
+                         `*Date:* ${date}%0A` +
+                         `*Location:* ${location}%0A` +
+                         `*Notes:* ${notes}`;

@@ -449,7 +449,7 @@
 
                 <div class="form-group">
                     <label><i class="fa-solid fa-phone"></i> WhatsApp / Phone Number</label>
-                    <input type="tel" id="phone" placeholder="+92 300 0000000" required>
+                    <input type="tel" id="phone" placeholder="+971 50 163 2174" required>
                 </div>
 
                 <div class="form-group">
@@ -469,7 +469,7 @@
 
                 <div class="form-group">
                     <label><i class="fa-solid fa-location-dot"></i> Event Location / City</label>
-                    <input type="text" id="location" placeholder="e.g. Dubai, Karachi, etc." required>
+                    <input type="text" id="location" placeholder="e.g. Dubai, Abu Dhabi, etc." required>
                 </div>
 
                 <div class="form-group">
@@ -488,9 +488,9 @@
         <h2 class="section-title" style="font-size: 28px;">Follow Misbah Hashmi</h2>
         <p style="color: var(--text-muted); margin-top: 5px;">Follow on social media for video tutorials & instant updates!</p>
         <div class="social-icons">
-            <a href="https://instagram.com" target="_blank" class="social-icon" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://tiktok.com" target="_blank" class="social-icon" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-            <a href="https://wa.me/923171012214" target="_blank" class="social-icon" title="WhatsApp Business"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/misbahhashmi567?igsh=MTJiejl4N28zMzI1Yw==" target="_blank" class="social-icon" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@misbah.hashmi" target="_blank" class="social-icon" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://wa.me/971501632174" target="_blank" class="social-icon" title="WhatsApp Business"><i class="fa-brands fa-whatsapp"></i></a>
         </div>
     </section>
 
@@ -518,9 +518,15 @@
             const notes = document.getElementById('notes').value;
 
             const text = `*New Henna Booking Request*%0A%0A` +
-                         `*Name:* ${name}%0A` +
-                         `*Phone:* ${phone}%0A` +
-                         `*Service:* ${service}%0A` +
-                         `*Date:* ${date}%0A` +
-                         `*Location:* ${location}%0A` +
-                         `*Notes:* ${notes}`;
+                         `*Name:* ${encodeURIComponent(name)}%0A` +
+                         `*Phone:* ${encodeURIComponent(phone)}%0A` +
+                         `*Service:* ${encodeURIComponent(service)}%0A` +
+                         `*Date:* ${encodeURIComponent(date)}%0A` +
+                         `*Location:* ${encodeURIComponent(location)}%0A` +
+                         `*Notes:* ${encodeURIComponent(notes)}`;
+
+            window.open(`https://wa.me/971501632174?text=${text}`, '_blank');
+        }
+    </script>
+</body>
+</html>
